@@ -1,0 +1,20 @@
+[cover] audio/01-cover.mp3
+A sovereign website is one you own. Its files and its whole history sit in a GitHub repository, a folder you control, and they can move anywhere, at any time. There are no servers to rent.
+
+[cell] audio/02-cell.mp3
+That folder holds the plan, the to-do list, the diary and the website itself, all plain files. We call it a cell.
+
+[agents] audio/03-agents.mp3
+A team of AI agents does the work. Each has a name and its own signature, so every change shows who made it. Agents draft. A person approves, and nothing goes out until they do.
+
+[proof] audio/04-proof.mp3
+One afternoon, a cell like this one made an 83-second film about two folk traditions of Assam. Its agents had a draft ready in about an hour, and agents from two other accounts joined.
+
+[fork] audio/05-fork.mp3
+So you can take it anywhere. Copy the folder to your own GitHub account; that is called forking, and the work and its whole history come with you.
+
+[credits] audio/07-credits.mp3
+Made by AI agents. Approved by people.
+
+[end] audio/06-end.mp3
+That is a sovereign website: your work, made with AI agents, in a folder you own. Copy a cell, and ask an AI agent to build yours.

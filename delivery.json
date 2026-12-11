@@ -1,0 +1,20 @@
+{
+  "id": "F-0030",
+  "title": "Yours to keep: a short film on sovereign websites",
+  "summary": "A 77-second vertical film on what a sovereign website is, made by AI agents in the Sovereign-Creation cell and approved by Dinis Cruz (v0.12, 1 Dec 2026). Requested by Mondweep Chakravorty.",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/",
+  "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
+  "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep",
+  "result_intro": "The film, version v0.12, 720x1280: the render (76.6 s) and Dinis Cruz's own browser recording of it (77.0 s, higher bitrate, the one to post). The MP4s are not kept in this repository (no file over 2 MB in git): they are in the public release vault 0b6mvape and, once Dinis Cruz pushes the tag, the cell's GitHub Release video-v1. Shown here is the cover, frame 0. The film also plays live in the browser at https://sovereign-creation.video.cells.sovereignweb.site/video/",
+  "result": [
+    {
+      "file": "result/yours-to-keep-v0.12-cover.png",
+      "kind": "image",
+      "title": "Yours to keep, v0.12: the cover (frame 0)",
+      "alt": "The film's cover on a navy ground: the title \"Sovereign Website\" in large white type, the line \"A website that is yours to keep.\" with \"yours\" in amber, and below it a folder labelled Sovereign-Creation holding cell.json, three named agent lights (designer, critic, writer) and the words \"AI agent team\", with a small copy of the folder beside it.",
+      "caption": "The video itself: yours-to-keep-v0.12.mp4 (5,547,532 bytes, sha256 2e4041ef9e1631dcae6b007cc84fa0ee32e0df559dc819cd3387af6e2e722217) and yours-to-keep-v0.12-take.mp4 (20,428,188 bytes, sha256 15f9f6a4a249384d61ab5013e83901530ca4b876beed37a06152ec79ac28618d), in the public release vault 0b6mvape (read key in the cell's releases/video-v1.json: https://github.com/SovereignWebsite/AgileCell__Video__Sovereign-Creation/blob/dev/releases/video-v1.json), and in the GitHub Release video-v1 of SovereignWebsite/AgileCell__Video__Sovereign-Creation once Dinis Cruz pushes the tag.",
+      "width": 720,
+      "height": 1280
+    }
+  ]
+}

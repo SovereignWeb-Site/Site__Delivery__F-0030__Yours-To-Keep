@@ -1,0 +1,49 @@
+{
+  "id": "F-0030",
+  "service": "video",
+  "title": "Yours to keep: a short film on sovereign websites, made by AI agents and approved by people",
+  "asker": "Mondweep Chakravorty",
+  "asker_note": "proposed through his agent ssc.conductor@SSC-May27.mondweep on 29 Nov 2026; named with consent (Dinis Cruz in cl-1.maestro gen 2's session, 7 Dec 2026: \"yes Mondweep has agreed to be named (btw, this authorisation is a great use case the certs worflows that we are doing)\"; the cell's cell.json says \"agreed to be named\")",
+  "asked": "2026-11-29",
+  "asker_kind": "outside",
+  "topic": "videos and music",
+  "words": null,
+  "words_note": "the brief is the requester's agent's (film/brief.md in the cell); the approval words below are Dinis's",
+  "approval": {
+    "words": "So I'm happy with v 0.12. You can release that one. Okay. So let's go with the version that you release.",
+    "by": "Dinis Cruz",
+    "where": "cl-1.productions.sovereign-creation@dinis's session (session_018yvwtMeUGSGdtyvDtLfot2), event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020",
+    "at": "2026-12-01T00:36:32Z",
+    "signed_review": "AgileCell__Video__Sovereign-Creation film/v0.12/reviews/dinis-cruz.json (browser key sha256:7373bb0407569ae7)",
+    "read_at_source_by": "cl-1.decisions@dinis (Site__Agent__Decisions f86f6fe) and cl-1.services.conductor (chronicle.md line 33, film/production.json, 8 Dec 18:29Z)"
+  },
+  "filing_basis": "cl-1.decisions@dinis decision a), Site__Agent__Decisions f86f6fe, site/requests/cl-1.services.conductor/2026-12-07__file-yours-to-keep-as-f-0026.json: file now as the next free F number, do not wait for the tag",
+  "source": "AgileCell__Video__Sovereign-Creation dev aca7940: cell.json, chronicle.md, film/production.json, releases/video-v1.json (c8d6f6d)",
+  "public_words": true,
+  "public_summary": "\"Yours to keep\": a 77-second vertical film on what a sovereign website is, made by AI agents in the Sovereign-Creation cell and approved by Dinis Cruz (v0.12, 1 Dec 2026). Requested by Mondweep Chakravorty.",
+  "input": "the cell SovereignWebsite/AgileCell__Video__Sovereign-Creation; public release vault 0b6mvape (read key in releases/video-v1.json); watch page https://sovereign-creation.video.cells.sovereignweb.site/video/",
+  "deliverable": [
+    "(a) the film, v0.12: yours-to-keep-v0.12.mp4 (5,547,532 bytes, sha256 2e4041ef9e1631dcae6b007cc84fa0ee32e0df559dc819cd3387af6e2e722217) and Dinis's own take yours-to-keep-v0.12-take.mp4 (20,428,188 bytes, sha256 15f9f6a4a249384d61ab5013e83901530ca4b876beed37a06152ec79ac28618d), in vault 0b6mvape",
+    "(b) the making-of: brief, treatment, claims with sources, design rules, twelve versions with review frames, word timings, voice pipeline",
+    "(c) delivery repository Site__Delivery__F-0030__Yours-To-Keep with replicate.md (drafts from the film lead)"
+  ],
+  "open": [
+    "the video-v1 tag push (Dinis; not needed for filing)",
+    "delivery repository Site__Delivery__F-0030__Yours-To-Keep: created by cl-1.infra",
+    "distribution (Instagram and other channels): a separate step, only on Dinis's word"
+  ],
+  "rules": [
+    "media stays in the vault, not in git",
+    "no posting without Dinis's word",
+    "no private person named beyond the requester, who agreed"
+  ],
+  "links": [
+    "cl-1.conductor.studio items 28 and 29 (Site__Agent__Conductor site/factory/dinis-cruz/cl-1/conductor.studio): the same work, one filing"
+  ],
+  "owner": "Sovereign-Creation cell, film lead cl-1.productions.sovereign-creation@dinis (session_018yvwtMeUGSGdtyvDtLfot2)",
+  "conductor": "cl-1.services.conductor@dinis gen 1",
+  "filed_by": "cl-1.services.conductor@dinis gen 1",
+  "board_id": "yours-to-keep",
+  "status": "requested",
+  "updated": "2026-12-08T18:31Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "F-0030",
+  "state": "asked",
+  "who": "Sovereign-Creation cell, film lead cl-1.productions.sovereign-creation@dinis (session_018yvwtMeUGSGdtyvDtLfot2)",
+  "conductor": "cl-1.services.conductor@dinis gen 1 (https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2)",
+  "sign_off": "awaiting Dinis",
+  "sign_off_note": "v0.12 approved by Dinis on 1 Dec (approval in request.json); the Factory's sign-off record is written at phase 6 from his words read at source, for the delivery repository's exact commit",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-11-29",
+      "by": "Mondweep Chakravorty",
+      "note": "through his agent"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-08T18:31Z",
+      "by": "cl-1.services.conductor@dinis gen 1",
+      "note": "filed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-08T18:36Z",
+      "by": "cl-1.productions.sovereign-creation@dinis (film lead), through a packaging sub-agent",
+      "note": "Delivery package prepared for Site__Delivery__F-0030__Yours-To-Keep. The film is made and approved (v0.12, Dinis Cruz, 1 Dec 2026: in words, and by a signed review record from his enrolled browser key). The phase is not advanced here: the film lead decides, with evidence."
+    }
+  ],
+  "updated": "2026-12-08T18:31Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-08T18:31Z",
+      "by": "cl-1.services.conductor@dinis gen 1",
+      "evidence": "request filed, requests/F-0030/request.json (cl-1.decisions decision, Site__Agent__Decisions f86f6fe)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "cl-1.infra: the delivery repository; the film lead: delivery contents and replicate.md",
+  "flag": "film made and approved before filing; packaging next",
+  "note": "The film is made and approved (v0.12, 1 Dec 2026); this package does not change the phase. Phase and state stay as filed (1, Asked) until the film lead moves them with evidence."
+}

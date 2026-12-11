@@ -1,0 +1,44 @@
+/* Delivery-site template. System fonts only; light and dark. Look after the studio's productions pages and the Factory. */
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#55544f;--accent:#1f5f46;--line:#dcd8cc;--card:#fff;--code:#f1efe8;--warn:#8a4b00;--ok:#1f5f46}
+@media (prefers-color-scheme:dark){:root{--bg:#101311;--fg:#ecebe6;--muted:#b6b4ac;--accent:#8fe0b4;--line:#30332e;--card:#181c19;--code:#1c1f1c;--warn:#ffc857;--ok:#8fe0b4}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.4rem .7rem;z-index:5}
+header,main,footer{max-width:68rem;margin:0 auto;padding:0 16px}
+header{padding-top:1.2rem}header nav{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.95rem}header nav a{font-weight:600}
+a{color:var(--accent);overflow-wrap:anywhere}
+.kicker{margin:1.4rem 0 0;color:var(--muted);font-size:.9rem;letter-spacing:.02em}
+.beta{border:1px solid currentColor;border-radius:999px;padding:0 .5rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin:.4rem 0 .6rem;overflow-wrap:anywhere}
+h2{font-size:1.4rem;margin:0 0 .7rem}h3{font-size:1.1rem;margin:1.4rem 0 .4rem}h4{font-size:1rem;margin:1rem 0 .3rem}
+section{border-top:1px solid var(--line);padding:1.6rem 0 .6rem}
+main{padding-bottom:2.5rem}
+.lede{font-size:1.12rem;max-width:46rem;color:var(--muted)}
+p,li,dd,blockquote{max-width:46rem}
+.wait{color:var(--warn);font-weight:700}
+.banner{border:2px solid var(--warn);border-radius:10px;padding:.7rem 1rem;background:var(--card);font-weight:400;color:var(--fg)}
+.banner strong{color:var(--warn)}
+.ok{color:var(--ok);font-weight:700}
+.meta{color:var(--muted);font-size:.88rem}
+code{font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--code);padding:.08em .3em;border-radius:3px;overflow-wrap:anywhere}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;overflow-x:auto;font-size:.88rem;line-height:1.5;max-width:100%}
+pre code{background:none;padding:0}pre.prompt{white-space:pre-wrap;overflow-wrap:anywhere}
+blockquote{margin:1rem 0;padding:.2rem 1rem;border-left:4px solid var(--accent);background:var(--card);border-radius:0 8px 8px 0}
+blockquote.words p{font-size:1.08rem}
+details{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.5rem .9rem;margin:.6rem 0;max-width:100%}
+summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}details[open] summary{margin-bottom:.5rem}
+dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;max-width:46rem}dl.facts dt{font-weight:700;color:var(--muted)}dl.facts dd{margin:0;overflow-wrap:anywhere}
+@media (max-width:560px){dl.facts{grid-template-columns:1fr}dl.facts dd{margin-bottom:.4rem}}
+.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem;margin:1rem 0}
+figure{margin:0}figure img,figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:.35rem}
+.result.file{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:1rem}
+.result.file figure img{max-width:32rem}
+.dl{display:inline-block;font-weight:700;padding:.5rem 1rem;border:2px solid var(--accent);border-radius:8px;text-decoration:none}
+.table{overflow-x:auto;max-width:100%}table{border-collapse:collapse;font-size:.92rem;margin:.8rem 0;width:100%}
+th,td{border:1px solid var(--line);padding:.4rem .6rem;vertical-align:top;text-align:left}th{background:var(--card)}
+.status{display:inline-block;border-radius:999px;padding:.05rem .65rem;font-size:.8rem;font-weight:700;border:1px solid currentColor;text-transform:uppercase;letter-spacing:.04em;color:var(--warn)}
+.status.s-delivered,.status.s-signed{color:var(--ok)}
+ul.cols{columns:2 18rem;font-size:.9rem}ul.cols li{break-inside:avoid}
+ol.history{font-size:.95rem}
+footer{border-top:1px solid var(--line);padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.88rem}

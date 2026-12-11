@@ -1,0 +1,12 @@
+# v0.10: put every picture beat on its word
+
+Dinis Cruz watched v0.9: "the video and content is great, it is just the audio that seems off (some places not 100% aligned with what is happening on the screen)". The pictures were timed by estimate; we now have the real time of every spoken word, measured from the audio (Mistral transcription with word timestamps), already converted into each scene's COMPONENT time: read `/tmp/claude-0/-home-user-AgileCell--Video--Sovereign-Creation/ed508f36-b8df-5826-a3e6-fd2451178896/scratchpad/align/beats.md`.
+
+Your job, for each of your scenes:
+1. Read the scene file and list every visual beat (something appears, changes, moves, is highlighted, fades) with its current time window (the `seg(t, a, b)` calls and similar) and the words it illustrates (comments in the files often say "on 'x'"; otherwise judge from the narration).
+2. Retime so each beat STARTS on its word: the change begins 0.0 to 0.25 s before the word's time in beats.md and is mostly complete within about 0.6 s after it. Never more than 0.25 s after the word. Things that must be read (labels, chips, names) stay fully visible for at least 1.2 s while their words are spoken. Keep each animation's duration and style; move the windows, don't redesign. Silent stretches (before the first word, between sentences, after the last word) may hold or carry slow motion.
+3. Do NOT change layout, sizes, colours, text, the kit, or the scene's length; do not touch other scenes or sc-kit/kit.js. Render stays a pure function of t.
+4. Test: `cd $ST && node site/productions/_build/shoot.js <scene-id> <frames folder> <times> portrait` at the word times of your key beats (and 0.3 s before each), plus a landscape frame or two. Frames into `/tmp/claude-0/-home-user-AgileCell--Video--Sovereign-Creation/ed508f36-b8df-5826-a3e6-fd2451178896/scratchpad/frames/v10/<scene-id>/`. Look at them; check nothing overlaps that did not before.
+5. Report in under 250 words: a table per scene of beat, word, word time, old window, new window; anything you could not align; frame paths. Commit nothing.
+
+`ST=/tmp/claude-0/-home-user-AgileCell--Video--Sovereign-Creation/ed508f36-b8df-5826-a3e6-fd2451178896/scratchpad/ext/studio` (scenes in `$ST/site/productions/lab/<id>/scene.js`). The lab server may be down: start it if shoot.js needs it (`cd $ST && python3 -m http.server 8770 -d site` in the background), and stop it when you finish.

@@ -1,0 +1,55 @@
+{
+  "external": [
+    {
+      "model": "voxtral-mini-tts-3",
+      "via": "Mistral API (api.mistral.ai; the key saved by Dinis Cruz on the session's environment, injected by the proxy)",
+      "parameters": {
+        "voice": "voice_3150",
+        "speed": 1.1,
+        "fork_speed": 1
+      },
+      "note": "The narration of v0.5 to v0.12, through the Studio's voice.py (loudness -18 LUFS). voice_3150 is a stock preset. v0.5 was voiced at x1.25; v0.6 onwards at x1.1; the fork clip at x1.0 from v0.9. 21 distinct clips are kept in the cell (film/vN/audio); v0.12's seven clips are v0.10's, byte for byte. Runs, characters and cost were not recorded."
+    },
+    {
+      "model": "voxtral-mini-latest",
+      "via": "Mistral API (transcription)",
+      "parameters": {
+        "timestamps": "word"
+      },
+      "note": "Word timestamps measured on v0.10's six narration clips (film/v0.10/word-timings.json), used to put every picture beat on its word, and the machine check of the voice against the script. Runs, tokens and cost were not recorded."
+    }
+  ],
+  "agent_sessions": [
+    {
+      "agent": "cl-1.productions.sovereign-creation (film lead)",
+      "session": "https://claude.ai/code/session_018yvwtMeUGSGdtyvDtLfot2",
+      "for": "Film lead and Scrum Master: backlog, treatment, scenes (with scene-smith and kit-smith sub-agents run from this session), voice, versions v0.1 to v0.12, renders, the approval checks, the release vault, this package"
+    },
+    {
+      "agent": "cl-1.design",
+      "session": "https://claude.ai/code/session_018yvwtNBVpPX8j9xcNRZK4H",
+      "for": "The look (film/design.md), frame reviews per version, the object kit reviews, the v0.12 cover spec"
+    },
+    {
+      "agent": "cl-1.critic",
+      "session": "https://claude.ai/code/session_018yvwtQgXNEPd7k4Bf29FLY",
+      "for": "Critic and synthetic viewers: the treatment and each version's round (film/reviews/vN/critic*.md, personas.md)"
+    },
+    {
+      "agent": "cl-1.writer",
+      "session": "https://claude.ai/code/session_018yvwtNncBTa67dyXN2Q45Y",
+      "for": "Words and claims: the narration of treatment v2.1 checked line by line against film/claims.md (film/reviews/v0.7/writer.md)"
+    },
+    {
+      "agent": "cl-1.creative-director",
+      "session": "https://claude.ai/code/session_018yvwtMoLKe7c8f1tjrZbnr",
+      "for": "The studio's creative direction; the last creative note on each version; the \"Yours to keep.\" call"
+    },
+    {
+      "agent": "cl-1.audience-panel",
+      "session": "https://claude.ai/code/session_018yvwtNeaF2BdfuVcESBUGj",
+      "for": "Synthetic audience panel: frame 0 tests at phone size, and the headline test (\"Yours to keep.\" against \"Yours to fork.\")"
+    }
+  ],
+  "cost_note": "No cost was measured for this delivery: the Mistral calls were not metered per call (characters, tokens or price), and the agents' sessions were not measured. So no cost and no total are given."
+}
