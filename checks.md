@@ -78,6 +78,16 @@ Re-run on 8 Dec 2026, 18:34 UTC: a fresh read-only clone of the public release v
 
 Both sizes and both sha256 match releases/video-v1.json and request.json exactly. The film lead first checked the vault by a clean clone on 7 Dec (now.md, 13:14).
 
+## 6. replicate.md tried from clean clones
+11 Dec 2026, 14:29 to 14:45 UTC, by the film lead on a cloud container (Python 3, Node 22, ffmpeg, Playwright's Chromium), in an empty folder:
+- Sources: `git clone --depth 1 -b dev` of the cell (da4fc01) and of Site__Agent__Studio (f1a1ca2).
+- Step 2 as first written did not build. The Studio's build also needs the film registered (production.json and productions.json), a Studio status word for the version, and no `owner_feedback` in the cell's shape. A full Studio build also stopped on another production's review signature (agile-history, not this film). replicate.md now gives these steps; with them the build passed (`build=0`).
+- Step 5: `render.js` wrote 2,299 frames, 720x1280, 76.633 s, no page errors, in 6.9 min.
+- **The re-render is byte-identical to the released file**: 5,547,532 bytes, sha256 2e4041ef9e1631dcae6b007cc84fa0ee32e0df559dc819cd3387af6e2e722217. The picture compared frame by frame gives SSIM 1.000000 and PSNR inf. The decoded sound has the same hash, fd50a181b39913f1 (first 16 hex digits).
+- Step 6: a fresh `sgit clone` of the public vault 0b6mvape, with the read key from the cell's `releases/video-v1.json`. Both MP4s match the sizes and sha256 there: 2e4041ef... (5,547,532) and 15f9f6a4... (20,428,188).
+- Step 6, the signature: `check-approval.mjs` against the export of `dc36714^`: 8 of 8 PASS, "Verified: Dinis Cruz approves exactly this version."
+- Not tried: step 3, re-voicing. It needs a Mistral key, and the MP3s are in the cell; the render above used them.
+
 ## Not checked here
 - The GitHub Release video-v1: not made yet (Dinis pushes the tag).
 - A person's listen to the released file: Dinis Cruz said "voice is good" on 30 Nov; nothing newer is recorded.
