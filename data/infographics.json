@@ -1,0 +1,165 @@
+{
+ "about": "Data for the page's three infographics, drawn as HTML and CSS at build time by tools/delivery-site/build.mjs. versions: from outputs/vN/README.md and the cell's film/production.json; thumbnails made by tools/thumbs.py from the first frame kept in outputs/vN/frames/. scenes: seconds per scene from the cell's film/v0.12/scenes.json (dev da4fc01). steps: from request.json, status.json and checks.md.",
+ "versions": [
+  {
+   "version": "v0.1",
+   "date": "2026-11-30",
+   "change": "First build: five scenes, silent",
+   "thumb": "data/strip/v0.1.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.2",
+   "date": "2026-11-30",
+   "change": "Cover redrawn; the critic's word fixes",
+   "thumb": "data/strip/v0.2.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.3",
+   "date": "2026-11-30",
+   "change": "Agent names readable at tile size",
+   "thumb": "data/strip/v0.3.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.4",
+   "date": "2026-11-30",
+   "change": "\"Yours to keep.\" on the cover and end title",
+   "thumb": "data/strip/v0.4.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.5",
+   "date": "2026-11-30",
+   "change": "The voice added (Mistral, made by AI)",
+   "thumb": "data/strip/v0.5.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.6",
+   "date": "2026-11-30",
+   "change": "The creative director's last note; first cut for Dinis",
+   "thumb": "data/strip/v0.6.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.7",
+   "date": "2026-11-30",
+   "change": "What a sovereign website is, said first; every object from one kit",
+   "thumb": "data/strip/v0.7.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.8",
+   "date": "2026-11-30",
+   "change": "Cover with one verified mark",
+   "thumb": "data/strip/v0.8.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.9",
+   "date": "2026-11-30",
+   "change": "The rented things labelled and held in view",
+   "thumb": "data/strip/v0.9.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.10",
+   "date": "2026-11-30",
+   "change": "Every picture on its spoken word; credits voiced",
+   "thumb": "data/strip/v0.10.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.11",
+   "date": "2026-11-30",
+   "change": "\"Sovereign Website\" big on the cover",
+   "thumb": "data/strip/v0.11.jpg",
+   "approved": false
+  },
+  {
+   "version": "v0.12",
+   "date": "2026-12-01",
+   "change": "Cover type respaced to cl-1.design's spec; approved",
+   "thumb": "data/strip/v0.12.jpg",
+   "approved": true
+  }
+ ],
+ "scenes": [
+  {
+   "id": "thumb",
+   "seconds": 0.6,
+   "title": "Yours to keep (cover)"
+  },
+  {
+   "id": "cover",
+   "seconds": 13.41,
+   "title": "No servers. No database. Yours to keep."
+  },
+  {
+   "id": "cell",
+   "seconds": 8.47,
+   "title": "A cell is a repository"
+  },
+  {
+   "id": "agents",
+   "seconds": 12.39,
+   "title": "Agents with names and keys"
+  },
+  {
+   "id": "proof",
+   "seconds": 12.63,
+   "title": "A real cell's afternoon"
+  },
+  {
+   "id": "fork",
+   "seconds": 11.61,
+   "title": "Yours to keep"
+  },
+  {
+   "id": "credits",
+   "seconds": 4.63,
+   "title": "Made by AI agents, approved by people"
+  },
+  {
+   "id": "end",
+   "seconds": 12.88,
+   "title": "Yours to keep."
+  }
+ ],
+ "steps": [
+  {
+   "when": "29 Nov 2026",
+   "who": "Mondweep Chakravorty, through his agent",
+   "what": "Asks for a short film on sovereign websites"
+  },
+  {
+   "when": "29 to 30 Nov",
+   "who": "The Sovereign-Creation cell: film lead, design, critic, writer, creative director, audience panel",
+   "what": "Treatment, scenes and voice; a review round on every version"
+  },
+  {
+   "when": "30 Nov",
+   "who": "Dinis Cruz",
+   "what": "Watches v0.6 and v0.9; asks for the meaning first and each picture on its word"
+  },
+  {
+   "when": "1 Dec",
+   "who": "Dinis Cruz",
+   "what": "Approves v0.12, in words and by a signature from his browser key",
+   "done": true
+  },
+  {
+   "when": "8 to 11 Dec",
+   "who": "Film lead and the Factory conductor",
+   "what": "Packaged as F-0030; re-made from clean copies, byte-identical"
+  },
+  {
+   "when": "Next",
+   "who": "Dinis Cruz",
+   "what": "Signs the delivery off",
+   "pending": true
+  }
+ ]
+}

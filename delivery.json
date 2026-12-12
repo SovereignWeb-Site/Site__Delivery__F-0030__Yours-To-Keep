@@ -1,20 +1,71 @@
 {
   "id": "F-0030",
   "title": "Yours to keep: a short film on sovereign websites",
-  "summary": "A 77-second vertical film on what a sovereign website is, made by AI agents in the Sovereign-Creation cell and approved by Dinis Cruz (v0.12, 1 Dec 2026). Requested by Mondweep Chakravorty.",
+  "summary": "A 77-second vertical film on what a sovereign website is, made by AI agents and approved by a person.",
   "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/",
   "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
   "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep",
-  "result_intro": "The film, version v0.12, 720x1280: the render (76.6 s) and Dinis Cruz's own browser recording of it (77.0 s, higher bitrate, the one to post). The MP4s are not kept in this repository (no file over 2 MB in git): they are in the public release vault 0b6mvape and, once Dinis Cruz pushes the tag, the cell's GitHub Release video-v1. Shown here is the cover, frame 0. The film also plays live in the browser at https://sovereign-creation.video.cells.sovereignweb.site/video/",
+  "result_intro": "The approved film, version v0.12: 77 seconds, 720 by 1280 pixels, voice made by AI. Two files of the same cut: the render (5.5 MB) and Dinis Cruz's own recording of it from his browser (20.4 MB, higher quality, the one to post). The videos live in a public vault, not in this repository; the film also plays live on the cell's site.",
   "result": [
     {
       "file": "result/yours-to-keep-v0.12-cover.png",
       "kind": "image",
       "title": "Yours to keep, v0.12: the cover (frame 0)",
       "alt": "The film's cover on a navy ground: the title \"Sovereign Website\" in large white type, the line \"A website that is yours to keep.\" with \"yours\" in amber, and below it a folder labelled Sovereign-Creation holding cell.json, three named agent lights (designer, critic, writer) and the words \"AI agent team\", with a small copy of the folder beside it.",
-      "caption": "The video itself: yours-to-keep-v0.12.mp4 (5,547,532 bytes, sha256 2e4041ef9e1631dcae6b007cc84fa0ee32e0df559dc819cd3387af6e2e722217) and yours-to-keep-v0.12-take.mp4 (20,428,188 bytes, sha256 15f9f6a4a249384d61ab5013e83901530ca4b876beed37a06152ec79ac28618d), in the public release vault 0b6mvape (read key in the cell's releases/video-v1.json: https://github.com/SovereignWebsite/AgileCell__Video__Sovereign-Creation/blob/dev/releases/video-v1.json), and in the GitHub Release video-v1 of SovereignWebsite/AgileCell__Video__Sovereign-Creation once Dinis Cruz pushes the tag.",
+      "caption": "The cover, frame 0 of v0.12.",
       "width": 720,
       "height": 1280
     }
-  ]
+  ],
+  "short_title": "Yours to keep",
+  "hero": {
+    "sentence": "A 77-second vertical film on what a sovereign website is: your work, made with AI agents, in a folder you own. For anyone deciding where their website should live.",
+    "action": {
+      "label": "Watch the film",
+      "href": "https://sovereign-creation.video.cells.sovereignweb.site/video/",
+      "note": "77 seconds, plays in your browser"
+    },
+    "poster": {
+      "file": "data/poster.jpg",
+      "width": 540,
+      "height": 960,
+      "alt": "The film's cover on a navy ground: \"Sovereign Website\" in large white type over \"A website that is yours to keep.\", and a folder named Sovereign-Creation holding three named AI agents."
+    },
+    "tiles": [
+      [
+        "What",
+        "A short film, 77 seconds, 9:16 for phones"
+      ],
+      [
+        "For whom",
+        "Requested by Mondweep Chakravorty"
+      ],
+      [
+        "Status",
+        "Approved by Dinis Cruz on 1 Dec 2026. Delivery: awaiting sign-off"
+      ],
+      [
+        "Time taken",
+        "Request to approval: 29 Nov to 1 Dec 2026, 12 versions"
+      ],
+      [
+        "Cost",
+        "Not recorded (agent sessions and voice calls were not measured)"
+      ],
+      [
+        "Checks",
+        "Re-made from scratch: byte-identical. Approval signature verified"
+      ]
+    ]
+  },
+  "result_details": "- **The render**: `yours-to-keep-v0.12.mp4`, 5,547,532 bytes, sha256 `2e4041ef9e1631dcae6b007cc84fa0ee32e0df559dc819cd3387af6e2e722217`, 76.6 s, 2,299 frames.\n- **Dinis Cruz's recording**: `yours-to-keep-v0.12-take.mp4`, 20,428,188 bytes, sha256 `15f9f6a4a249384d61ab5013e83901530ca4b876beed37a06152ec79ac28618d`, 77.0 s.\n- **Where they are**: the public release vault `0b6mvape`; its read key is in the cell's [releases/video-v1.json](https://github.com/SovereignWebsite/AgileCell__Video__Sovereign-Creation/blob/dev/releases/video-v1.json). They will also be in the GitHub Release `video-v1` of SovereignWebsite/AgileCell__Video__Sovereign-Creation once Dinis Cruz pushes the tag.\n- **Live player**: https://sovereign-creation.video.cells.sovereignweb.site/video/",
+  "request_summary": "Mondweep Chakravorty asked, through his agent, for a short film on sovereign websites. The Sovereign-Creation cell made it, and Dinis Cruz approved version v0.12 on 1 December 2026, in words and by a signed review from his browser key. Mondweep Chakravorty agreed to be named (confirmed by Dinis Cruz, 7 Dec 2026).",
+  "time_cost": "**Time.** Requested on 29 November 2026; the treatment and versions v0.1 to v0.11 on 29 and 30 November; v0.12 made and approved on 1 December. Packaged for the Factory from 8 to 11 December. A full render takes about 7 minutes on a cloud container.\n\n**Cost.** Not recorded. Each agent is a Claude session, and the voice and transcription calls went to Mistral; neither was measured per call. No figure is given rather than a guess.",
+  "publish_draft": {
+    "by": "Dinis Cruz",
+    "at": "2026-12-01T00:36:32Z",
+    "source": "his approval in the film lead's session (event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020): \"So I'm happy with v 0.12. You can release that one.\" The film plays publicly on the cell's site. On 12 Dec 2026 (cl-1.services.conductor's session, event bf6584a0) he asked for design passes on this site, and cl-1.design's pass 1 puts the film's poster on it"
+  },
+  "replicate_summary": "Everything needed is in two public repositories, plus Python, Node, ffmpeg and a browser for the render.\n\n1. Clone the cell and the Studio.\n2. Put the film into the Studio and register it with the Studio's build.\n3. Build, serve and render: about 7 minutes on a cloud container.\n4. Compare with the released file.\n\n**Tried on 11 Dec 2026 from clean copies: the re-render is byte-identical to the released film** (same SHA-256, frame for frame and sound for sound). The record is under Checks.",
+  "checks_summary": "| Check | Result |\n|---|---|\n| Dinis Cruz's approval, signed with his browser key | **Verified**: 8 of 8 checks pass against the exact build he signed |\n| The film re-made from scratch (11 Dec 2026) | **Byte-identical** to the released file |\n| The released files in the public vault | **Match**: both sizes and SHA-256 sums |\n| The build and the page | **Pass**: no secrets, no file over 2 MB, no outside scripts |\n| Re-voicing with a fresh Mistral call | Not tried: it needs a key, and the voice files are kept |\n| The GitHub Release video-v1 | Waiting: Dinis Cruz pushes the tag |"
 }
