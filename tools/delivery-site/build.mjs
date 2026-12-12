@@ -138,7 +138,7 @@ const section = (sid, h, body) => body && S.push(`<section id="${sid}" aria-labe
 const items = !showMedia ? [] : (d.result || []).map(r => {
   const f = copy(r.file); const cap = r.caption ? `<figcaption>${inline(r.caption)}</figcaption>` : '';
   const prev = r.preview ? copy(r.preview) : null;
-  if (r.kind === 'image') return `<figure class="result"><a href="${f}"><img src="${f}" alt="${esc(r.alt || r.title || '')}"${r.width ? ` width="${r.width}" height="${r.height}"` : ''} loading="lazy"></a>${cap}</figure>`;
+  if (r.kind === 'image') return `<figure class="result${d.result_compact ? ' compact' : ''}"><a href="${f}"><img src="${f}" alt="${esc(r.alt || r.title || '')}"${r.width ? ` width="${r.width}" height="${r.height}"` : ''} loading="lazy"></a>${cap}</figure>`;
   if (r.kind === 'video') return `<figure class="result"><video controls preload="metadata" src="${f}"${prev ? ` poster="${prev}"` : ''}></video>${cap}</figure>`;
   const size = fs.statSync(path.join(SRC, r.file)).size;
   return `<div class="result file"><p><a class="dl" href="${f}">${esc(r.title || path.basename(r.file))}</a> <span class="meta">${esc(path.extname(r.file).slice(1).toUpperCase())}, ${(size / 1024 / 1024).toFixed(1)} MB</span></p>${prev ? `<figure><img src="${prev}" alt="${esc(r.alt || 'A preview of ' + (r.title || r.file))}" loading="lazy"></figure>` : ''}${cap}</div>`;
@@ -150,16 +150,18 @@ if (groups) {
 } else resultHtml += `<div class="results">${items.join('\n')}</div>`;
 if (!showMedia) resultHtml = `${d.result_intro ? `<p>${inline(d.result_intro)}</p>\n` : ''}<p class="held">The result is kept with the delivery and is shown here once it is signed off.</p>
 <ul>${(d.result || []).map(r => `<li>${esc(r.title || path.basename(r.file))}${r.caption ? `: <span class="meta">${inline(r.caption)}</span>` : ''}</li>`).join('')}</ul>`;
-else if (!signoff && draft) resultHtml = `<p class="meta">Shown before sign-off because ${esc(draft.by)} allowed it on ${esc(draft.at || '')} (${inline(draft.source)}).</p>\n` + resultHtml;
-resultHtml += techDetails(d.result_details ? markdown(d.result_details, 2) : '');
+else if (!signoff && draft) resultHtml = `<p class="meta">${draft.note ? inline(draft.note) : `Shown before sign-off because ${esc(draft.by)} allowed it on ${esc(draft.at || '')} (${inline(draft.source)}).`}</p>\n` + resultHtml;
+resultHtml += techDetails((d.result_details ? markdown(d.result_details, 2) : '') + (!signoff && draft && draft.note ? `<p class="meta">Shown before sign-off: ${esc(draft.by)}, ${esc(draft.at || '')}, ${inline(draft.source)}.</p>` : ''));
 section('result', 'Result', resultHtml);
 
 // 2. request
-const reqRows = [['Asked by', req.asker], ['When', req.asked], ['Service', req.service], ['Input', req.input], ['Source', req.source]].filter(r => r[1]);
+const reqRows = [['Asked by', req.asker], ['When', req.asked], ['Service', req.service]].filter(r => r[1]);
+const reqTech = [['Input', req.input], ['Source', req.source]].filter(r => r[1]);
 const ask = publicWords && req.words ? `<blockquote class="words"><p>${inline(String(req.words).replace(/^"|"$/g, ''))}</p></blockquote>`
   : `<p>${inline(d.request_summary || req.public_summary || `A request for ${req.service ? 'a ' + req.service : 'this delivery'}: ${title}.`)}</p>\n<p class="meta">The asker's own words are kept with the request, and shown here only when they are marked public.</p>`;
 section('request', 'Request', `${ask}
 <dl class="facts">${reqRows.map(([k, v]) => `<dt>${k}</dt><dd>${inline(v)}</dd>`).join('')}</dl>
+${techDetails(reqTech.length ? `<dl class="facts">${reqTech.map(([k, v]) => `<dt>${k}</dt><dd>${inline(v)}</dd>`).join('')}</dl>` : '')}
 ${read('scope.md') ? `<details><summary>The scope: what was and was not to be made</summary>${markdown(read('scope.md'), 2)}</details>` : ''}`);
 
 // 3. how it was made: the versions strip, prompts, everything made on the way
@@ -253,8 +255,8 @@ let heroHtml = `<p class="kicker">${esc(id)} · ${esc(req.service || 'delivery')
 if (hero) {
   const poster = showMedia && hero.poster && fs.existsSync(path.join(SRC, hero.poster.file)) ? copy(hero.poster.file, hero.poster.file) : null;
   const act = hero.action ? `<p class="actions"><a class="btn" href="${esc(hero.action.href)}">${esc(hero.action.label)}</a>${hero.action.note ? ` <span class="meta">${inline(hero.action.note)}</span>` : ''}</p>` : '';
-  heroHtml += `<div class="hero${poster ? ' with-poster' : ''}"><div class="hero-text">${hero.sentence ? `<p class="lede">${inline(hero.sentence)}</p>` : ''}${act}</div>${poster ? `<figure class="poster"><a href="${esc(hero.action ? hero.action.href : poster)}"><img src="${poster}" alt="${esc(hero.poster.alt || '')}" width="${hero.poster.width || 540}" height="${hero.poster.height || 960}"><span class="play" aria-hidden="true">${esc(hero.action ? hero.action.label : '')}</span></a>${hero.poster.caption ? `<figcaption>${inline(hero.poster.caption)}</figcaption>` : ''}</figure>` : ''}</div>`;
-  if ((hero.tiles || []).length) heroHtml += `<dl class="tiles">${hero.tiles.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${inline(v)}</dd></div>`).join('')}</dl>`;
+  heroHtml += `<div class="hero${poster ? ' with-poster' : ''}"><div class="hero-text">${hero.sentence ? `<p class="lede">${inline(hero.sentence)}</p>` : ''}${act}</div>${poster ? `<figure class="poster"><a href="${esc(hero.action ? hero.action.href : poster)}"${hero.poster.link_label ? ` aria-label="${esc(hero.poster.link_label)}"` : ''}><img src="${poster}" alt="${esc(hero.poster.alt || '')}" width="${hero.poster.width || 540}" height="${hero.poster.height || 960}"><span class="play" aria-hidden="true"></span></a>${hero.poster.caption ? `<figcaption>${inline(hero.poster.caption)}</figcaption>` : ''}</figure>` : ''}</div>`;
+  if ((hero.tiles || []).length) heroHtml += `<dl class="tiles">${hero.tiles.map(([k, v, w]) => `<div${w === 'wide' ? ' class="wide"' : ''}><dt>${esc(k)}</dt><dd>${inline(v)}</dd></div>`).join('')}</dl>`;
 } else if (summary) heroHtml += `<p class="lede">${inline(summary)}</p>`;
 if (!signoff) heroHtml += `\n<p class="wait banner" role="note"><strong>Awaiting sign-off.</strong> Shown marked as a draft, and shared only once it is signed off.</p>`;
 const html = `<!doctype html>
